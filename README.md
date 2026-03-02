@@ -22,4 +22,4 @@ To see the time, flick your eyes across the LEDs. Moving one's head does not ach
 -------
 
 ## Current issues and future fixes
-1. Edit mode spontaneously turns on despite the button not being pressed. Unsure at this time as to why this occurs. **Fix**: edit mode will only be on if the button is continuously pressed down.
+1. All buttons on the PCB are floating, thus making button input totally unreliable. This could easily be remedied by adding pull-down/pull-up resistors to the input pins. There are no current plans to pay for the manufacturing of a new PCB to remedy the issue.
