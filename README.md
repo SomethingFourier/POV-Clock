@@ -7,10 +7,10 @@ This is an LED clock that makes use of persistence-of-vision to display time and
 
 This project was made in collaboration with 2 others: Joshua Sevick and Kolby Kriegelstein.
 
-I, Jesse Thompson, was responsible for the PCB design, Real-time Clock (RTC), and implementing the rotary encoder's drivers in the RTC. All group members made their own drivers for the UART, ADC (for temperature), and bar of 16 LED's.
+I was responsible for the PCB design, Real-time Clock (RTC), and implementing the rotary encoder's drivers in the RTC. All group members made their own drivers for the UART, ADC (for temperature), and the bar of 16 LEDs.
 
 
-The design is based on the NXP MKL16Z MCU and was programmed in C++ using Keil uVision.
+The design is based on the NXP MKL16Z MCU and was programmed in C++.
 
 -------
 
@@ -21,5 +21,6 @@ To see the time, flick your eyes across the LEDs. Moving one's head does not ach
 
 -------
 
-## Current issues and future fixes
-1. All buttons on the PCB are floating, thus making button input totally unreliable. This could easily be remedied by adding pull-down/pull-up resistors to the input pins. There are no current plans to pay for the manufacturing of a new PCB to remedy the issue.
+## Issues
+1. Floating button (fixed):
+> The button to toggle edit mode (to set time) was not pulled up. After some investigation, I realized the problem was that I failed to properly setup the pull-up resistor on that GPIO pin. The clock is now usable.
