@@ -1,0 +1,20 @@
+To flash this project requires an NXP FRDM-board (I'm using the FRDM-KL25Z Board) running the Segger J-Link Software to flash the custom board for this project. If I were to redo this project, I would have made the custom board independently programmable. But, since I have no current plans of redesigning the Schematic and PCB anytime soon, this is what you have to do.
+
+To flash the board with a program, first build the program.
+
+Second, in the software directory, run the following in your terminal:
+JLinkExe -device MKL16Z128xxx4 -if SWD -speed 4000 -autoconnect 1
+
+Third, once in the J-Link terminal, run the following commands sequentially
+r
+h
+loadfile build/POV-clock.elf
+r
+g
+
+Fourth, you can enter "exit" into the J-Link terminal, or simple unplug the FRDM board from your computer. The program is now on the custom board.
+
+
+r / h resets and halts the core.
+loadfile erases and flashes the .elf.
+r / g resets and starts execution.
