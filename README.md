@@ -26,3 +26,5 @@ To see the time, flick your eyes across the LEDs. Moving one's head does not ach
 > The button to toggle edit mode (to set time) was not pulled up. After some investigation, I realized the problem was that I failed to properly setup the pull-up resistor on that GPIO pin. The clock is now usable.
 2. Adding LED brightness control
 > The goal is to make the third, currently unused, button toggle between the rotary encoder editing time and editing LED brightness. This could, however, be achieved simply by making the min/hour toggle button simply toggle between min/hr/LED brightness. There could be another, better purpose of the third button, but I haven't come up with one yet. Maybe just resetting the clock? Maybe to push everything forward or backward for daylight savings time?
+3. Making an enclosure
+> I plan on making an enclosure for this very soon. Should be simple. Just a box with buttons on it to actuate the PCB buttons.
